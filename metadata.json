@@ -1,0 +1,6 @@
+{
+  "name": "PM Shri Vidyalaya Cyber Club",
+  "description": "Vibrant, high-fidelity portfolio website featuring immersive interactive simulations, learning sandbox labs, and student showcase for PM Shri Vidyalaya's Cyber Club.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
